@@ -14,7 +14,7 @@ This chart bootstraps a [prometheus-operator](https://github.com/coreos/promethe
 
 ## Prerequisites
   - Kubernetes 1.10+ with Beta APIs
-  - Helm 2.10 (For a workaround using an earlier version see [below]())
+  - Helm 2.10 (For a workaround using an earlier version see [below](#helm-210-workaround))
 
 ## Installing the Chart
 
