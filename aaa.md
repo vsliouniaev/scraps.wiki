@@ -254,6 +254,6 @@ For more in-depth documentation of configuration options meanings, please see
 - [Grafana](https://github.com/helm/charts/tree/master/stable/grafana#grafana-helm-chart)
 
 ## Helm <2.10 workaround
-The `crd-install` hook is required to deploy the prometheus operator CRDs before they are used. If you are forced to use an earlier version of Helm you can work around this requirement by
-1. Installing prometheus-operator by itself, disabling everything but the prometheus-operator component, and also setting `prometheusOperator.serviceMonitor.selfMonitor=false`
-2. Creating a release with all the other components, and configuring `prometheus.additionalServiceMonitors` to scrape the prometheus-operator service
+The `crd-install` hook is required to deploy the prometheus operator CRDs before they are used. If you are forced to use an earlier version of Helm you can work around this requirement as follows:
+1. Install prometheus-operator by itself, disabling everything but the prometheus-operator component, and also setting `prometheusOperator.serviceMonitor.selfMonitor=false`
+2. Install all the other components, and configure `prometheus.additionalServiceMonitors` to scrape the prometheus-operator service.
